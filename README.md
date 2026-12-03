@@ -1,120 +1,100 @@
 # 👋 Hi, I'm Eduardo
 
-**AI Systems Engineer** focused on building reliable AI infrastructure, RAG architectures, semantic search, and backend systems for AI applications.
+**Software Engineer | Python | Backend & AI Systems**
 
-I build production-oriented AI systems ranging from document intelligence platforms to reusable model infrastructure, with emphasis on clean architecture, reliability, observability, and provider-agnostic design.
+I'm a Software Engineer focused on building reliable, maintainable, and scalable backend systems, APIs, and developer tools.
 
----
+My work combines software architecture, asynchronous programming, database integration, distributed system resilience, and applied artificial intelligence.
 
-## 🎯 Focus
-
-* AI infrastructure & LLM integrations
-* RAG systems & retrieval architectures
-* Embeddings & vector databases
-* Backend engineering with Python & FastAPI
-* Resilient and observable AI systems
-* Multi-tenant AI applications
-* Document intelligence platforms
+I hold a Bachelor's degree in Software Engineering and am currently pursuing a postgraduate degree in Data Science and Artificial Intelligence.
 
 ---
 
-## 🚀 Featured Projects
+## 🎯 Engineering Focus
 
-### ModelCore — Provider-Agnostic AI Infrastructure
-
-Open-source Python library for building reliable and provider-independent AI applications.
-
-Designed as an infrastructure layer between applications and AI providers, keeping provider SDKs isolated while exposing normalized interfaces and reusable reliability components.
-
-**Key capabilities:**
-
-* Provider-agnostic chat generation
-* OpenAI and Ollama adapters
-* Async generation and streaming
-* Embeddings
-* Structured outputs with Pydantic
-* Retry, timeout and exponential backoff
-* Deterministic caching with TTL
-* Multi-provider fallback
-* Circuit breaker
-* Model routing strategies
-* Routing and generation telemetry
-* Optional OpenTelemetry integration
-* Tool calling with validated execution
-* Fully asynchronous architecture
-* Extensive deterministic test suite
-
-Built around **composition over inheritance**, interface segregation, normalized internal models, and clean separation between application logic and external AI SDKs.
-
-📦 Public Python library
-🔗 [github.com/EduDev365/modelcore](https://github.com/EduDev365/modelcore)
-
----
-
-### DocCore — AI Document Intelligence Platform
-
-Multi-tenant SaaS for AI-powered document understanding, semantic retrieval, and knowledge interaction.
-
-The platform implements a complete RAG pipeline for ingesting, processing, indexing, retrieving, and reasoning over documents.
-
-**Architecture highlights:**
-
-* Document ingestion and validation
-* Text extraction and chunking
-* Embedding generation
-* PostgreSQL + pgvector vector storage
-* Semantic retrieval
-* Context construction for LLMs
-* Async worker-based ingestion
-* Redis-backed infrastructure
-* Multi-tenant data isolation
-* FastAPI backend
-
-DocCore focuses on the **application/product layer**, while ModelCore focuses on reusable **AI model infrastructure**.
-
-🔒 Private project — architecture available through showcase material.
-
----
-
-## 🧠 Engineering Interests
-
-I'm particularly interested in the engineering challenges behind production AI systems:
-
-* How to abstract multiple AI providers without leaking SDK-specific behavior
-* How to make LLM integrations resilient to failures and rate limits
-* How to design observable AI pipelines
-* How to route requests between models based on cost, latency, and quality
-* How to build maintainable RAG architectures
-* How to separate AI infrastructure from domain-specific application logic
+- Backend engineering & REST API development
+- Software architecture & system design
+- Asynchronous programming & background processing
+- Database design, caching & data persistence
+- Automated testing & software quality
+- System reliability & observability
+- AI infrastructure & LLM-powered applications
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages & Backend**
-Python • FastAPI • AsyncIO • REST APIs
 
-**AI & Retrieval**
-LLMs • RAG • Embeddings • Semantic Search • Structured Outputs • Tool Calling
+Python • C/C++ • FastAPI • Pydantic • AsyncIO • REST APIs
 
-**Data & Infrastructure**
-PostgreSQL • pgvector • Redis • Docker
+**Databases & Infrastructure**
 
-**Engineering**
-Pytest • TDD • Clean Architecture • Protocol-based interfaces • Observability • Resilience Patterns
+PostgreSQL • SQL • Redis • Docker • Linux • pgvector
+
+**Software Engineering**
+
+Clean Architecture • SOLID • Design Patterns • Pytest • TDD • OpenTelemetry • Git
+
+**Artificial Intelligence**
+
+LLMs • RAG • Embeddings • Semantic Search • NLP • Tool Calling
+
+---
+
+## 🚀 Featured Projects
+
+### ModelCore — Extensible AI Integration Library
+
+Open-source Python library designed to simplify external AI provider integrations through standardized interfaces and reusable infrastructure components.
+
+**Engineering highlights:**
+
+- Modular and provider-independent architecture
+- Asynchronous execution and streaming
+- Retry, timeout, circuit breaker and fallback strategies
+- Caching and request routing
+- Observability and OpenTelemetry integration
+- Automated testing and validated interfaces
+
+📦 Published on PyPI
+
+🔗 [View repository](https://github.com/EduDev365/modelcore)
+
+### DocCore — Multi-Tenant Document Processing Platform
+
+A SaaS platform for document processing, semantic search, and AI-powered knowledge interaction.
+
+**Engineering highlights:**
+
+- REST API built with FastAPI
+- Multi-tenant architecture and data isolation
+- PostgreSQL and Redis infrastructure
+- Asynchronous background workers
+- Document ingestion and processing pipelines
+- Semantic retrieval and LLM integration
+
+🔒 Private project — architecture available through showcase material.
+
+### Portuguese Text Similarity — NLP Research Project
+
+Academic project focused on semantic similarity between Portuguese texts.
+
+- Sentence embeddings and cosine similarity
+- Interactive Streamlit interface
+- Session-based history and CSV export
+- CLI tools and reproducible experiments
 
 ---
 
 ## 🎓 Education
 
-**Bachelor's Degree in Software Engineering**
-
-**Postgraduate Degree in Data Science & Artificial Intelligence** — ongoing
+- **Bachelor's Degree in Software Engineering** — Completed in 2026
+- **Postgraduate Degree in Data Science & Artificial Intelligence** — In progress
 
 ---
 
 ## 📫 Contact
 
-📧 **Email:** [tof_eduardo@hotmail.com](mailto:tof_eduardo@hotmail.com)
-
-💻 **GitHub:** [github.com/EduDev365](https://github.com/EduDev365)
+- [LinkedIn](https://linkedin.com/in/eduardo-pacheco-205930414)
+- [Email](mailto:tof_eduardo@hotmail.com)
